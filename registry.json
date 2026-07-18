@@ -1,0 +1,8 @@
+{
+  "tasks": [
+    {
+      "name": "dynamo/log-report",
+      "path": "log-report"
+    }
+  ]
+}

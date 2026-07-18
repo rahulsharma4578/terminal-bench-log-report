@@ -1,0 +1,39 @@
+Traceback (most recent call last):
+  File "/home/sr/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py", line 350, in run
+    await self._prepare()
+  File "/home/sr/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py", line 379, in _prepare
+    await self._setup_agent_environment()
+  File "/home/sr/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py", line 1099, in _setup_agent_environment
+    await self._start_agent_environment()
+  File "/home/sr/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py", line 1105, in _start_agent_environment
+    await asyncio.wait_for(
+    ...<4 lines>...
+    )
+  File "/home/sr/.local/share/uv/python/cpython-3.13.14-linux-x86_64-gnu/lib/python3.13/asyncio/tasks.py", line 507, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/home/sr/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker.py", line 891, in start
+    await self._run_docker_compose_command(["build"])
+  File "/home/sr/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker.py", line 656, in _run_docker_compose_command
+    raise RuntimeError(
+    ...<5 lines>...
+    )
+RuntimeError: Docker compose command failed for environment log-report. Command: docker compose --project-name log-report__4maddve__env --project-directory /home/sr/Downloads/fix-task-broken/log-report/environment -f /tmp/tmpg5_85x2q/log-report__4MADDve__env-docker-compose-resources.json -f /home/sr/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f /tmp/tmpwarmw031/docker-compose-environment.json -f /tmp/tmpapu94l_w/docker-compose-mounts.json -f /home/sr/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmpdf09xwj0/docker-compose-egress-control-services.json build. Return code: 1. Stdout: Compose can now delegate builds to bake for better performance.
+ To do so, set COMPOSE_BAKE=true.
+#0 building with "default" instance using docker driver
+
+#1 [main internal] load .dockerignore
+#1 transferring context: 2B done
+#1 DONE 0.0s
+
+#2 [main internal] load build definition from Dockerfile
+#2 transferring dockerfile: 248B done
+#2 DONE 0.0s
+
+#3 [main internal] load metadata for docker.io/library/python:3.12.11@sha256:a6b6a83b8b3de57c3ebab8a4aa9d04edd4eff442f0e56e9fe84fa85d7a7b6764
+#3 ERROR: docker.io/library/python:3.12.11@sha256:a6b6a83b8b3de57c3ebab8a4aa9d04edd4eff442f0e56e9fe84fa85d7a7b6764: not found
+------
+ > [main internal] load metadata for docker.io/library/python:3.12.11@sha256:a6b6a83b8b3de57c3ebab8a4aa9d04edd4eff442f0e56e9fe84fa85d7a7b6764:
+------
+failed to solve: python:3.12.11@sha256:a6b6a83b8b3de57c3ebab8a4aa9d04edd4eff442f0e56e9fe84fa85d7a7b6764: docker.io/library/python:3.12.11@sha256:a6b6a83b8b3de57c3ebab8a4aa9d04edd4eff442f0e56e9fe84fa85d7a7b6764: not found
+. Stderr: None. 

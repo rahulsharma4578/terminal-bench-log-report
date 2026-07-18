@@ -1,0 +1,84 @@
+Building Docker image harbor-prebuilt:harbor-docker-egress-control-sidecar--b67f71411fe7d8f5 from /home/sr/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/harbor-docker-egress-control-sidecar using /home/sr/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/harbor-docker-egress-control-sidecar/Dockerfile at 2026-07-18 14:54:54.899711+00:00
+Trial log-report__4MADDve failed: Docker compose command failed for environment log-report. Command: docker compose --project-name log-report__4maddve__env --project-directory /home/sr/Downloads/fix-task-broken/log-report/environment -f /tmp/tmpg5_85x2q/log-report__4MADDve__env-docker-compose-resources.json -f /home/sr/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f /tmp/tmpwarmw031/docker-compose-environment.json -f /tmp/tmpapu94l_w/docker-compose-mounts.json -f /home/sr/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmpdf09xwj0/docker-compose-egress-control-services.json build. Return code: 1. Stdout: Compose can now delegate builds to bake for better performance.
+ To do so, set COMPOSE_BAKE=true.
+#0 building with "default" instance using docker driver
+
+#1 [main internal] load .dockerignore
+#1 transferring context: 2B done
+#1 DONE 0.0s
+
+#2 [main internal] load build definition from Dockerfile
+#2 transferring dockerfile: 248B done
+#2 DONE 0.0s
+
+#3 [main internal] load metadata for docker.io/library/python:3.12.11@sha256:a6b6a83b8b3de57c3ebab8a4aa9d04edd4eff442f0e56e9fe84fa85d7a7b6764
+#3 ERROR: docker.io/library/python:3.12.11@sha256:a6b6a83b8b3de57c3ebab8a4aa9d04edd4eff442f0e56e9fe84fa85d7a7b6764: not found
+------
+ > [main internal] load metadata for docker.io/library/python:3.12.11@sha256:a6b6a83b8b3de57c3ebab8a4aa9d04edd4eff442f0e56e9fe84fa85d7a7b6764:
+------
+failed to solve: python:3.12.11@sha256:a6b6a83b8b3de57c3ebab8a4aa9d04edd4eff442f0e56e9fe84fa85d7a7b6764: docker.io/library/python:3.12.11@sha256:a6b6a83b8b3de57c3ebab8a4aa9d04edd4eff442f0e56e9fe84fa85d7a7b6764: not found
+. Stderr: None. 
+Collecting main service artifacts
+Failed to download artifact '/app/report.json' from service 'main' (best-effort)
+Traceback (most recent call last):
+  File "/home/sr/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py", line 350, in run
+    await self._prepare()
+  File "/home/sr/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py", line 379, in _prepare
+    await self._setup_agent_environment()
+  File "/home/sr/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py", line 1099, in _setup_agent_environment
+    await self._start_agent_environment()
+  File "/home/sr/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/trial/trial.py", line 1105, in _start_agent_environment
+    await asyncio.wait_for(
+    ...<4 lines>...
+    )
+  File "/home/sr/.local/share/uv/python/cpython-3.13.14-linux-x86_64-gnu/lib/python3.13/asyncio/tasks.py", line 507, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/home/sr/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker.py", line 891, in start
+    await self._run_docker_compose_command(["build"])
+  File "/home/sr/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker.py", line 656, in _run_docker_compose_command
+    raise RuntimeError(
+    ...<5 lines>...
+    )
+RuntimeError: Docker compose command failed for environment log-report. Command: docker compose --project-name log-report__4maddve__env --project-directory /home/sr/Downloads/fix-task-broken/log-report/environment -f /tmp/tmpg5_85x2q/log-report__4MADDve__env-docker-compose-resources.json -f /home/sr/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f /tmp/tmpwarmw031/docker-compose-environment.json -f /tmp/tmpapu94l_w/docker-compose-mounts.json -f /home/sr/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmpdf09xwj0/docker-compose-egress-control-services.json build. Return code: 1. Stdout: Compose can now delegate builds to bake for better performance.
+ To do so, set COMPOSE_BAKE=true.
+#0 building with "default" instance using docker driver
+
+#1 [main internal] load .dockerignore
+#1 transferring context: 2B done
+#1 DONE 0.0s
+
+#2 [main internal] load build definition from Dockerfile
+#2 transferring dockerfile: 248B done
+#2 DONE 0.0s
+
+#3 [main internal] load metadata for docker.io/library/python:3.12.11@sha256:a6b6a83b8b3de57c3ebab8a4aa9d04edd4eff442f0e56e9fe84fa85d7a7b6764
+#3 ERROR: docker.io/library/python:3.12.11@sha256:a6b6a83b8b3de57c3ebab8a4aa9d04edd4eff442f0e56e9fe84fa85d7a7b6764: not found
+------
+ > [main internal] load metadata for docker.io/library/python:3.12.11@sha256:a6b6a83b8b3de57c3ebab8a4aa9d04edd4eff442f0e56e9fe84fa85d7a7b6764:
+------
+failed to solve: python:3.12.11@sha256:a6b6a83b8b3de57c3ebab8a4aa9d04edd4eff442f0e56e9fe84fa85d7a7b6764: docker.io/library/python:3.12.11@sha256:a6b6a83b8b3de57c3ebab8a4aa9d04edd4eff442f0e56e9fe84fa85d7a7b6764: not found
+. Stderr: None. 
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/sr/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/trial/artifact_handler.py", line 330, in _download_artifact
+    await source_env.service_download_file(
+    ...<3 lines>...
+    )
+  File "/home/sr/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker.py", line 1052, in service_download_file
+    await self.download_file(source_path, target_path)
+  File "/home/sr/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker.py", line 1037, in download_file
+    await self._platform.download_file(source_path, target_path)
+  File "/home/sr/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker_unix.py", line 185, in download_file
+    await self._env._run_docker_compose_command(
+    ...<2 lines>...
+    )
+  File "/home/sr/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker.py", line 656, in _run_docker_compose_command
+    raise RuntimeError(
+    ...<5 lines>...
+    )
+RuntimeError: Docker compose command failed for environment log-report. Command: docker compose --project-name log-report__4maddve__env --project-directory /home/sr/Downloads/fix-task-broken/log-report/environment -f /tmp/tmpg5_85x2q/log-report__4MADDve__env-docker-compose-resources.json -f /home/sr/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f /tmp/tmpwarmw031/docker-compose-environment.json -f /tmp/tmpapu94l_w/docker-compose-mounts.json -f /home/sr/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-egress-control.yaml -f /tmp/tmpdf09xwj0/docker-compose-egress-control-services.json cp main:/app/report.json jobs/2026-07-18__20-24-54/log-report__4MADDve/artifacts/app/report.json. Return code: 1. Stdout: no container found for service "main"
+. Stderr: None. 
+Not retrying trial because the maximum number of retries has been reached

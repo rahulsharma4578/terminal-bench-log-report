@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "log-report",
+        "source": "fix-task-broken"
+    },
+    "trial_name": "log-report__wnMdL4x",
+    "trials_dir": "jobs/2026-07-18__20-31-32",
+    "agent": {
+        "name": "nop"
+    },
+    "job_id": "6f281aef-1a79-4e6b-a958-fa183476e038"
+}
